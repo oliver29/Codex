@@ -1,0 +1,5 @@
+product_id,impressions,clicks,cost,conversions,conversion_value
+SKU-1,1200,180,240.0,15,1500
+SKU-2,800,40,60.0,2,120
+SKU-3,400,20,25.0,1,40
+SKU-4,50,5,4.0,0,0

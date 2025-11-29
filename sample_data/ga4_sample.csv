@@ -1,0 +1,5 @@
+product_id,sessions,addToCarts,beginCheckout,purchases
+SKU-1,900,140,100,70
+SKU-2,500,60,15,5
+SKU-3,300,35,10,3
+SKU-5,100,10,2,1
